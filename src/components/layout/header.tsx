@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
-import { Menu } from "lucide-react";
+import { Menu, Globe } from "lucide-react";
 import { cn } from "@/lib/utils";
 import {
   Menubar,
@@ -18,6 +18,12 @@ const navLinks = [
   { href: "#cases", label: "Cases" },
   { href: "#projects", label: "Projects" },
   { href: "#contact", label: "Contact" },
+];
+
+const languages = [
+    { code: "en", label: "English" },
+    { code: "es", label: "Español" },
+    { code: "fr", label: "Français" },
 ];
 
 const Header = () => {
@@ -75,6 +81,18 @@ const Header = () => {
                         {navLinks.map(link => (
                             <MenubarItem key={link.href} asChild>
                                 <a href={link.href} onClick={(e) => handleLinkClick(e, link.href)} className="cursor-pointer">{link.label}</a>
+                            </MenubarItem>
+                        ))}
+                    </MenubarContent>
+                </MenubarMenu>
+                <MenubarMenu>
+                    <MenubarTrigger>
+                        <Globe className="h-4 w-4" />
+                    </MenubarTrigger>
+                    <MenubarContent>
+                        {languages.map(lang => (
+                             <MenubarItem key={lang.code}>
+                                {lang.label}
                             </MenubarItem>
                         ))}
                     </MenubarContent>
