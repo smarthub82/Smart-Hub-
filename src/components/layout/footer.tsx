@@ -1,11 +1,10 @@
 import { Facebook, Instagram, Github, Mail, Phone } from 'lucide-react';
 
 const socialLinks = [
-  { icon: Facebook, href: '#', label: 'Facebook' },
-  { icon: Instagram, href: '#', label: 'Instagram' },
+  { icon: Instagram, href: 'https://www.instagram.com/smarthub_ecom?igsh=bDg3cnh5ZWk2ZzE2', label: 'Instagram' },
   { icon: Github, href: '#', label: 'GitHub' },
-  { icon: Mail, href: '#', label: 'Email' },
-  { icon: Phone, href: '#', label: 'WhatsApp' },
+  { icon: Mail, href: 'mailto:info@smarthub.com', label: 'Email' },
+  { icon: Phone, href: 'https://wa.me/message/WQAO2ZDXQ2MWO1', label: 'WhatsApp' },
 ];
 
 const Footer = () => {
@@ -21,6 +20,8 @@ const Footer = () => {
               key={social.label}
               href={social.href}
               aria-label={social.label}
+              target="_blank"
+              rel="noopener noreferrer"
               className="text-muted-foreground transition-colors hover:text-accent-foreground"
             >
               <social.icon className="h-6 w-6" />

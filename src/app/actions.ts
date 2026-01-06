@@ -9,6 +9,7 @@ const formSchema = z.object({
   message: z.string().min(10),
 });
 
+// This function is no longer used for the contact form, but we'll keep it for now.
 export async function submitContactForm(values: z.infer<typeof formSchema>) {
   const parsed = formSchema.safeParse(values);
 

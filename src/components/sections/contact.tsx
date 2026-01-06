@@ -6,20 +6,17 @@ import * as z from "zod";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
-import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "@/components/ui/form";
-import { useToast } from "@/hooks/use-toast";
-import { submitContactForm } from "@/app/actions";
+import { Form, FormControl, FormField, FormItem, FormMessage } from "@/components/ui/form";
 import { useTransition } from "react";
 import { FadeIn } from "@/components/fade-in";
-import { Facebook, Instagram, Github, Mail, Phone } from 'lucide-react';
+import { Instagram, Github, Mail, Phone } from 'lucide-react';
 
 
 const socialLinks = [
-    { icon: Facebook, href: '#', label: 'Facebook' },
-    { icon: Instagram, href: '#', label: 'Instagram' },
+    { icon: Instagram, href: 'https://www.instagram.com/smarthub_ecom?igsh=bDg3cnh5ZWk2ZzE2', label: 'Instagram' },
     { icon: Github, href: '#', label: 'GitHub' },
-    { icon: Mail, href: '#', label: 'Email' },
-    { icon: Phone, href: '#', label: 'WhatsApp' },
+    { icon: Mail, href: 'mailto:info@smarthub.com', label: 'Email' },
+    { icon: Phone, href: 'https://wa.me/message/WQAO2ZDXQ2MWO1', label: 'WhatsApp' },
   ];
 
 const formSchema = z.object({
@@ -30,7 +27,6 @@ const formSchema = z.object({
 });
 
 const Contact = () => {
-  const { toast } = useToast();
   const [isPending, startTransition] = useTransition();
 
   const form = useForm<z.infer<typeof formSchema>>({
@@ -44,22 +40,12 @@ const Contact = () => {
   });
 
   function onSubmit(values: z.infer<typeof formSchema>) {
-    startTransition(async () => {
-      const result = await submitContactForm(values);
-      if (result.success) {
-        toast({
-          title: "Message Sent!",
-          description: "Thanks for reaching out. I'll get back to you soon.",
-        });
-        form.reset();
-      } else {
-        toast({
-          title: "Uh oh! Something went wrong.",
-          description: result.message || "There was a problem with your request.",
-          variant: "destructive",
-        });
-      }
-    });
+    const phoneNumber = "447445516638";
+    const { name, email, subject, message } = values;
+    const whatsappMessage = `Hi, I'm ${name} (${email}).\n\nSubject: ${subject}\n\nMessage: ${message}`;
+    const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(whatsappMessage)}`;
+    window.open(whatsappUrl, '_blank');
+    form.reset();
   }
 
   return (
@@ -75,6 +61,8 @@ const Contact = () => {
               key={social.label}
               href={social.href}
               aria-label={social.label}
+              target="_blank"
+              rel="noopener noreferrer"
               className="text-muted-foreground transition-colors hover:text-accent-foreground"
             >
               <social.icon className="h-6 w-6" />
