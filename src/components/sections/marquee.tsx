@@ -1,12 +1,12 @@
 const marqueeItems = [
-  "Web Design",
-  "Development",
-  "Marketing",
-  "Branding",
-  "Performance",
-  "Strategy",
+  "Shopify Expert",
+  "Conversion Optimization",
+  "Speed Performance",
+  "Growth Marketing",
+  "Ecommerce Strategy",
+  "Mobile-First Design",
 ];
-const icons = ["🚀", "💻", "📈", "✨", "⚡", "🎯"];
+const icons = ["🚀", "🎯", "⚡", "📈", "💫", "📱"];
 
 const Marquee = () => {
   const items = [...marqueeItems, ...marqueeItems]; // Duplicate for seamless loop

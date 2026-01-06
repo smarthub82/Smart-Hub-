@@ -6,6 +6,8 @@ import Services from '@/components/sections/services';
 import Cases from '@/components/sections/cases';
 import Projects from '@/components/sections/projects';
 import Contact from '@/components/sections/contact';
+import HowItWorks from '@/components/sections/how-it-works';
+import FlowSync from '@/components/sections/flow-sync';
 
 export default function Home() {
   return (
@@ -17,6 +19,8 @@ export default function Home() {
         <Services />
         <Cases />
         <Projects />
+        <HowItWorks />
+        <FlowSync />
         <Contact />
       </main>
       <Footer />

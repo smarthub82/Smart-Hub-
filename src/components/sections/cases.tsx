@@ -1,29 +1,45 @@
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import Image from "next/image";
 import { FadeIn } from "@/components/fade-in";
+import { cn } from "@/lib/utils";
 
 const caseStudies = [
     {
-        title: "E-commerce Store",
-        imageId: "case-ecommerce",
+        title: "Lifestyle apparel storefront",
+        imageId: "case-apparel",
+        subtitle: "Apparel D2C",
+        description: "Rebuilt PDP, simplified nav, added bundles & UGC.",
         metrics: [
-            { value: "+145%", label: "Sales Growth" },
-            { value: "2.3s", label: "Load Time" },
-            { value: "+89%", label: "ROAS" },
+            { value: "+38%", label: "CR" },
+            { value: "-32%", label: "TTFB" },
+            { value: "+21%", label: "AOV" },
         ],
     },
     {
-        title: "SaaS Platform",
-        imageId: "case-saas",
+        title: "Beauty & skincare PDP",
+        imageId: "case-skincare",
+        subtitle: "Beauty & Skincare",
+        description: "Landing system for ads + quiz + reviews integration.",
         metrics: [
-            { value: "+234%", label: "Signups" },
-            { value: "98%", label: "Uptime" },
-            { value: "+67%", label: "Retention" },
+            { value: "+54%", label: "Paid ROAS" },
+            { value: "+27%", label: "Email Rev" },
+            { value: "-40%", label: "Bounce" },
         ],
     },
+    {
+        title: "Athletic footwear homepage",
+        imageId: "case-footwear",
+        subtitle: "Footwear Brand",
+        description: "Speed sprint + checkout trust & microcopy overhaul.",
+        metrics: [
+            { value: "CLS < 0.05", label: "" },
+            { value: "LCP 1.9s", label: "" },
+            { value: "+16%", label: "CR" },
+        ],
+    }
 ];
 
-const CaseCard = ({ title, imageId, metrics, index }: (typeof caseStudies)[0] & { index: number }) => {
+const CaseCard = ({ title, subtitle, description, imageId, metrics, index }: (typeof caseStudies)[0] & { index: number }) => {
     const image = PlaceHolderImages.find(p => p.id === imageId);
     return (
         <FadeIn delay={index * 200}>
@@ -41,12 +57,14 @@ const CaseCard = ({ title, imageId, metrics, index }: (typeof caseStudies)[0] & 
                     )}
                 </div>
                 <div className="p-8 lg:p-12">
-                    <h3 className="text-2xl lg:text-3xl font-bold mb-6">{title}</h3>
+                    <h3 className="text-2xl lg:text-3xl font-bold mb-2">{title}</h3>
+                    <p className="text-primary font-semibold mb-4">{subtitle}</p>
+                    <p className="text-muted-foreground mb-6">{description}</p>
                     <div className="grid grid-cols-3 gap-4">
                         {metrics.map(metric => (
-                            <div key={metric.label} className="text-center">
+                            <div key={metric.value} className="text-center">
                                 <p className="text-2xl lg:text-3xl font-bold bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent mb-1">{metric.value}</p>
-                                <p className="text-xs text-muted-foreground">{metric.label}</p>
+                                {metric.label && <p className="text-xs text-muted-foreground">{metric.label}</p>}
                             </div>
                         ))}
                     </div>
@@ -63,10 +81,10 @@ const Cases = () => {
             <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
                 <FadeIn className="text-center mb-12">
                     <h2 className="text-3xl md:text-4xl font-black tracking-tighter mb-4">
-                        Recent <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">Success Stories</span>
+                        Recent <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">wins</span>
                     </h2>
                     <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-                       Real results from real projects
+                       A snapshot of outcomes after design + CRO + speed + marketing alignment.
                     </p>
                 </FadeIn>
 
@@ -79,5 +97,4 @@ const Cases = () => {
         </section>
     )
 }
-import { cn } from "@/lib/utils";
 export default Cases;

@@ -11,6 +11,16 @@ import { useToast } from "@/hooks/use-toast";
 import { submitContactForm } from "@/app/actions";
 import { useTransition } from "react";
 import { FadeIn } from "@/components/fade-in";
+import { Facebook, Instagram, Github, Mail, Phone } from 'lucide-react';
+
+
+const socialLinks = [
+    { icon: Facebook, href: '#', label: 'Facebook' },
+    { icon: Instagram, href: '#', label: 'Instagram' },
+    { icon: Github, href: '#', label: 'GitHub' },
+    { icon: Mail, href: '#', label: 'Email' },
+    { icon: Phone, href: '#', label: 'WhatsApp' },
+  ];
 
 const formSchema = z.object({
   name: z.string().min(2, "Name must be at least 2 characters."),
@@ -57,11 +67,20 @@ const Contact = () => {
       <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <FadeIn className="text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-black tracking-tighter mb-4">
-            Let's Build Something <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">Amazing</span>
+            Social & <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">Contact</span>
           </h2>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Ready to start your project? Get in touch and let's discuss your vision.
-          </p>
+          <div className="mt-6 flex justify-center gap-6">
+          {socialLinks.map((social) => (
+            <a
+              key={social.label}
+              href={social.href}
+              aria-label={social.label}
+              className="text-muted-foreground transition-colors hover:text-accent-foreground"
+            >
+              <social.icon className="h-6 w-6" />
+            </a>
+          ))}
+        </div>
         </FadeIn>
 
         <FadeIn delay={200} className="max-w-2xl mx-auto">

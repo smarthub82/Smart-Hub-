@@ -1,52 +1,124 @@
 {
   "placeholderImages": [
     {
-      "id": "case-ecommerce",
-      "description": "E-commerce Store Case Study Image",
-      "imageUrl": "https://images.unsplash.com/photo-1598023707260-bb5987bf06e9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxlY29tbWVyY2UlMjBkYXNoYm9hcmR8ZW58MHx8fHwxNzY3NzAyMTQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "ecommerce dashboard"
+      "id": "hero-portrait",
+      "description": "Portrait of Muhammad Suleiman",
+      "imageUrl": "https://images.unsplash.com/photo-1594672830234-ba4cfe1202dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWFuJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzY3NjgxODQyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man portrait"
     },
     {
-      "id": "case-saas",
-      "description": "SaaS Platform Case Study Image",
-      "imageUrl": "https://images.unsplash.com/photo-1748439146117-31978164865d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhbmFseXRpY3MlMjBjaGFydHxlbnwwfHx8fDE3Njc2OTc4MDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "analytics chart"
+      "id": "case-apparel",
+      "description": "Lifestyle apparel storefront",
+      "imageUrl": "https://images.unsplash.com/photo-1623120389902-6c846c80f4c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhcHBhcmVsJTIwc3RvcmV8ZW58MHx8fHwxNzY3NzAyNjI4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "apparel store"
     },
     {
-      "id": "project-alpha",
-      "description": "Project Alpha Image",
-      "imageUrl": "https://images.unsplash.com/photo-1738996747326-65b5d7d7fe9b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZmluYW5jaWFsJTIwZ3JhcGh8ZW58MHx8fHwxNzY3NjU3MTE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "financial graph"
+      "id": "case-skincare",
+      "description": "Beauty & skincare PDP",
+      "imageUrl": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxza2luY2FyZSUyMHByb2R1Y3R8ZW58MHx8fHwxNzY3NjEzNDE3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "skincare product"
     },
     {
-      "id": "project-beta",
-      "description": "Project Beta Image",
-      "imageUrl": "https://images.unsplash.com/photo-1557324232-b8917d3c3dcb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjb2RlJTIwZWRpdG9yfGVufDB8fHx8MTc2NzY5MzM3NXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "code editor"
+      "id": "case-footwear",
+      "description": "Athletic footwear homepage",
+      "imageUrl": "https://images.unsplash.com/photo-1575456456278-936c89ccdb7b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cnVubmluZyUyMHNob2V8ZW58MHx8fHwxNzY3Njk0Njg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "running shoe"
     },
     {
-      "id": "project-gamma",
-      "description": "Project Gamma Image",
-      "imageUrl": "https://images.unsplash.com/photo-1728566849567-c68e8530c254?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZGVzaWduJTIwbW9ja3VwfGVufDB8fHx8MTc2NzcwMjE0N3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "design mockup"
+      "id": "flowsync-viz",
+      "description": "FlowSync AI Visualization",
+      "imageUrl": "https://images.unsplash.com/photo-1584291527908-033f4d6542c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxkYXRhJTIwdmlzdWFsaXphdGlvbnxlbnwwfHx8fDE3Njc2MjE5MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "data visualization"
     },
     {
-      "id": "project-delta",
-      "description": "Project Delta Image",
-      "imageUrl": "https://images.unsplash.com/photo-1582137490248-c53207ec5602?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGVyc29uJTIwd3JpdGluZ3xlbnwwfHx8fDE3Njc2MDAzNzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "person writing"
+      "id": "sales-proof-1",
+      "description": "Sales Proof 1",
+      "imageUrl": "https://images.unsplash.com/photo-1587400563263-e77a5590bfe7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzYWxlcyUyMGdyYXBofGVufDB8fHx8MTc2NzcwMjYyOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sales graph"
     },
     {
-      "id": "project-epsilon",
-      "description": "Project Epsilon Image",
-      "imageUrl": "https://images.unsplash.com/photo-1709715357520-5e1047a2b691?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0ZWFtJTIwbWVldGluZ3xlbnwwfHx8fDE3Njc2OTUxNDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "team meeting"
+      "id": "sales-proof-2",
+      "description": "Sales Proof 2",
+      "imageUrl": "https://images.unsplash.com/photo-1659018966825-43297e655ccf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkYXNoYm9hcmQlMjBjaGFydHxlbnwwfHx8fDE3Njc2MzU3MzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dashboard chart"
     },
     {
-      "id": "project-zeta",
-      "description": "Project Zeta Image",
-      "imageUrl": "https://images.unsplash.com/photo-1523206489230-c012c64b2b48?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtb2JpbGUlMjBhcHB8ZW58MHx8fHwxNzY3Njc5ODQ3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "mobile app"
+      "id": "sales-proof-3",
+      "description": "Sales Proof 3",
+      "imageUrl": "https://images.unsplash.com/photo-1723095816936-fcda04ba0ece?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxyZXZlbnVlJTIwZ3Jvd3RofGVufDB8fHx8MTc2NzcwMjYyOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "revenue growth"
+    },
+    {
+      "id": "sales-proof-4",
+      "description": "Sales Proof 4",
+      "imageUrl": "https://images.unsplash.com/photo-1712640183722-ec59693f7c82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhbmFseXRpY3MlMjByZXBvcnR8ZW58MHx8fHwxNzY3NzAyNjI4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "analytics report"
+    },
+    {
+      "id": "sales-proof-5",
+      "description": "Sales Proof 5",
+      "imageUrl": "https://images.unsplash.com/photo-1657581502266-929a581e4ab0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y29udmVyc2lvbiUyMHJhdGV8ZW58MHx8fHwxNzY3NzAyNjI4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "conversion rate"
+    },
+    {
+      "id": "sales-proof-6",
+      "description": "Sales Proof 6",
+      "imageUrl": "https://images.unsplash.com/photo-1758691736548-073bc97cdff4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzYWxlcyUyMGRhdGF8ZW58MHx8fHwxNzY3NzAyNjI4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sales data"
+    },
+    {
+      "id": "sales-proof-7",
+      "description": "Sales Proof 7",
+      "imageUrl": "https://images.unsplash.com/photo-1599658880436-c61792e70672?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxlY29tbWVyY2UlMjBzdGF0c3xlbnwwfHx8fDE3Njc3MDI2Mjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ecommerce stats"
+    },
+    {
+      "id": "sales-proof-8",
+      "description": "Sales Proof 8",
+      "imageUrl": "https://images.unsplash.com/photo-1651922118990-4017b1f29fd3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtYXJrZXRpbmclMjByZXN1bHRzfGVufDB8fHx8MTc2NzcwMjYyOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "marketing results"
+    },
+    {
+      "id": "sales-proof-9",
+      "description": "Sales Proof 9",
+      "imageUrl": "https://images.unsplash.com/photo-1543384099-81268aaad890?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxrcGklMjBkYXNoYm9hcmR8ZW58MHx8fHwxNzY3NzAyNjI4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "kpi dashboard"
+    },
+    {
+      "id": "sales-proof-10",
+      "description": "Sales Proof 10",
+      "imageUrl": "https://images.unsplash.com/photo-1634542984003-e0fb8e200e91?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwcm9maXQlMjBjaGFydHxlbnwwfHx8fDE3Njc3MDI2Mjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "profit chart"
+    },
+    {
+      "id": "sales-proof-11",
+      "description": "Sales Proof 11",
+      "imageUrl": "https://images.unsplash.com/photo-1542744173-05336fcc7ad4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmaW5hbmNpYWwlMjBkYXRhfGVufDB8fHx8MTc2NzY5OTQ5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "financial data"
+    },
+    {
+      "id": "sales-proof-12",
+      "description": "Sales Proof 12",
+      "imageUrl": "https://images.unsplash.com/photo-1762340273209-c9140221ea42?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx1c2VyJTIwZW5nYWdlbWVudHxlbnwwfHx8fDE3Njc2MDM3NzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "user engagement"
+    },
+    {
+      "id": "sales-proof-13",
+      "description": "Sales Proof 13",
+      "imageUrl": "https://images.unsplash.com/photo-1646910083956-8c08a99d79a8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjdXN0b21lciUyMG1ldHJpY3N8ZW58MHx8fHwxNzY3NzAyNjI4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "customer metrics"
+    },
+    {
+      "id": "sales-proof-14",
+      "description": "Sales Proof 14",
+      "imageUrl": "https://images.unsplash.com/photo-1591696205602-2f950c417cb9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxncm93dGglMjBjaGFydHxlbnwwfHx8fDE3Njc2MTg4ODh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "growth chart"
+    },
+    {
+      "id": "sales-proof-15",
+      "description": "Sales Proof 15",
+      "imageUrl": "https://images.unsplash.com/photo-1758518729829-162d6bf27b5e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwZXJmb3JtYW5jZSUyMHJlcG9ydHxlbnwwfHx8fDE3Njc3MDI2Mjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "performance report"
     }
   ]
 }

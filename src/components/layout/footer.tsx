@@ -1,10 +1,11 @@
-import { Twitter, Linkedin, Github, Instagram } from 'lucide-react';
+import { Facebook, Instagram, Github, Mail, Phone } from 'lucide-react';
 
 const socialLinks = [
-  { icon: Twitter, href: '#', label: 'Twitter' },
-  { icon: Linkedin, href: '#', label: 'LinkedIn' },
-  { icon: Github, href: '#', label: 'GitHub' },
+  { icon: Facebook, href: '#', label: 'Facebook' },
   { icon: Instagram, href: '#', label: 'Instagram' },
+  { icon: Github, href: '#', label: 'GitHub' },
+  { icon: Mail, href: '#', label: 'Email' },
+  { icon: Phone, href: '#', label: 'WhatsApp' },
 ];
 
 const Footer = () => {
@@ -12,7 +13,7 @@ const Footer = () => {
     <footer className="border-t border-border py-12 px-4 sm:px-6 lg:px-8">
       <div className="mx-auto max-w-7xl text-center">
         <h2 className="mb-6 text-2xl font-bold bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
-          Portfolio
+          Muhammad Suleiman
         </h2>
         <div className="mb-6 flex justify-center gap-6">
           {socialLinks.map((social) => (
@@ -27,7 +28,7 @@ const Footer = () => {
           ))}
         </div>
         <p className="text-sm text-muted-foreground/60">
-          © {new Date().getFullYear()} Portfolio. All rights reserved.
+          © {new Date().getFullYear()} Muhammad Suleiman. All rights reserved.
         </p>
       </div>
     </footer>

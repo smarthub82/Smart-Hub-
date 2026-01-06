@@ -14,7 +14,6 @@ import {
 } from "@/components/ui/menubar";
 
 const navLinks = [
-  { href: "#home", label: "Home" },
   { href: "#services", label: "Services" },
   { href: "#cases", label: "Cases" },
   { href: "#projects", label: "Projects" },
@@ -39,14 +38,19 @@ const Header = () => {
     setIsMobileMenuOpen(false);
   }
 
-  const NavLink = ({ href, label }: { href: string; label: string }) => (
-    <a
-      href={href}
-      onClick={(e) => handleLinkClick(e, href)}
-      className="text-muted-foreground transition-colors hover:text-accent-foreground relative py-2 text-sm after:absolute after:bottom-0 after:left-0 after:h-0.5 after:bg-gradient-to-r from-primary to-accent after:w-0 after:transition-all after:duration-300 hover:after:w-full"
-    >
-      {label}
-    </a>
+  const NavContent = () => (
+    <>
+        {navLinks.map((link) => (
+            <a
+            key={link.href}
+            href={link.href}
+            onClick={(e) => handleLinkClick(e, link.href)}
+            className="text-muted-foreground transition-colors hover:text-accent-foreground relative py-2 text-sm after:absolute after:bottom-0 after:left-0 after:h-0.5 after:bg-gradient-to-r from-primary to-accent after:w-0 after:transition-all after:duration-300 hover:after:w-full"
+            >
+            {link.label}
+            </a>
+        ))}
+    </>
   );
 
   return (
@@ -60,25 +64,22 @@ const Header = () => {
     >
       <div className="container mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <a href="#home" onClick={(e) => handleLinkClick(e, '#home')} className="text-xl font-bold bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
-          Portfolio
+          M. Suleiman
         </a>
 
         <nav className="hidden md:flex items-center gap-2">
-          <Menubar className="border-none bg-transparent">
-            {navLinks.map((link) => (
-               <MenubarMenu key={link.href}>
-                 <MenubarTrigger asChild>
-                    <a
-                      href={link.href}
-                      onClick={(e) => handleLinkClick(e, link.href)}
-                      className="text-muted-foreground transition-colors hover:text-accent-foreground relative py-2 text-sm after:absolute after:bottom-0 after:left-0 after:h-0.5 after:bg-gradient-to-r from-primary to-accent after:w-0 after:transition-all after:duration-300 hover:after:w-full cursor-pointer"
-                    >
-                      {link.label}
-                    </a>
-                 </MenubarTrigger>
-               </MenubarMenu>
-            ))}
-          </Menubar>
+            <Menubar className="border-none bg-transparent">
+                <MenubarMenu>
+                    <MenubarTrigger>Menu</MenubarTrigger>
+                    <MenubarContent>
+                        {navLinks.map(link => (
+                            <MenubarItem key={link.href} asChild>
+                                <a href={link.href} onClick={(e) => handleLinkClick(e, link.href)} className="cursor-pointer">{link.label}</a>
+                            </MenubarItem>
+                        ))}
+                    </MenubarContent>
+                </MenubarMenu>
+            </Menubar>
         </nav>
 
         <div className="flex items-center gap-2">
@@ -86,7 +87,7 @@ const Header = () => {
             size="sm"
             className="hidden md:flex rounded-full font-semibold text-white bg-gradient-to-r from-primary to-accent hover:scale-105 hover:shadow-lg hover:shadow-primary/30 transition-all"
           >
-            Hire Me
+            Start a project
           </Button>
 
           <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
@@ -98,16 +99,14 @@ const Header = () => {
             <SheetContent side="right" className="bg-background">
               <div className="flex flex-col items-center justify-center h-full">
                 <nav className="flex flex-col items-center gap-8 mb-8">
-                  {navLinks.map((link) => (
-                    <NavLink key={link.href} {...link} />
-                  ))}
+                    <NavContent />
                 </nav>
                  <Button
                     size="sm"
                     className="rounded-full font-semibold text-white bg-gradient-to-r from-primary to-accent hover:scale-105 hover:shadow-lg hover:shadow-primary/30 transition-all"
                     onClick={() => setIsMobileMenuOpen(false)}
                   >
-                    Hire Me
+                    Start a project
                   </Button>
               </div>
             </SheetContent>
