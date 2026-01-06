@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "case-ecommerce",
+      "description": "E-commerce Store Case Study Image",
+      "imageUrl": "https://images.unsplash.com/photo-1598023707260-bb5987bf06e9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxlY29tbWVyY2UlMjBkYXNoYm9hcmR8ZW58MHx8fHwxNzY3NzAyMTQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ecommerce dashboard"
+    },
+    {
+      "id": "case-saas",
+      "description": "SaaS Platform Case Study Image",
+      "imageUrl": "https://images.unsplash.com/photo-1748439146117-31978164865d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhbmFseXRpY3MlMjBjaGFydHxlbnwwfHx8fDE3Njc2OTc4MDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "analytics chart"
+    },
+    {
+      "id": "project-alpha",
+      "description": "Project Alpha Image",
+      "imageUrl": "https://images.unsplash.com/photo-1738996747326-65b5d7d7fe9b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZmluYW5jaWFsJTIwZ3JhcGh8ZW58MHx8fHwxNzY3NjU3MTE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "financial graph"
+    },
+    {
+      "id": "project-beta",
+      "description": "Project Beta Image",
+      "imageUrl": "https://images.unsplash.com/photo-1557324232-b8917d3c3dcb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjb2RlJTIwZWRpdG9yfGVufDB8fHx8MTc2NzY5MzM3NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "code editor"
+    },
+    {
+      "id": "project-gamma",
+      "description": "Project Gamma Image",
+      "imageUrl": "https://images.unsplash.com/photo-1728566849567-c68e8530c254?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZGVzaWduJTIwbW9ja3VwfGVufDB8fHx8MTc2NzcwMjE0N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "design mockup"
+    },
+    {
+      "id": "project-delta",
+      "description": "Project Delta Image",
+      "imageUrl": "https://images.unsplash.com/photo-1582137490248-c53207ec5602?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGVyc29uJTIwd3JpdGluZ3xlbnwwfHx8fDE3Njc2MDAzNzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person writing"
+    },
+    {
+      "id": "project-epsilon",
+      "description": "Project Epsilon Image",
+      "imageUrl": "https://images.unsplash.com/photo-1709715357520-5e1047a2b691?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0ZWFtJTIwbWVldGluZ3xlbnwwfHx8fDE3Njc2OTUxNDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "team meeting"
+    },
+    {
+      "id": "project-zeta",
+      "description": "Project Zeta Image",
+      "imageUrl": "https://images.unsplash.com/photo-1523206489230-c012c64b2b48?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtb2JpbGUlMjBhcHB8ZW58MHx8fHwxNzY3Njc5ODQ3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile app"
+    }
+  ]
 }
