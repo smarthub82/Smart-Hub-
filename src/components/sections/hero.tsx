@@ -18,9 +18,8 @@ const Hero = () => {
             <div className="text-center md:text-left">
                 <FadeIn>
                     <h1 className="text-4xl md:text-6xl font-black tracking-tighter mb-6 leading-tight">
-                    Muhammad <br />
                     <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
-                        Suleiman
+                        SMART HUB
                     </span>
                     </h1>
                 </FadeIn>
@@ -42,7 +41,7 @@ const Hero = () => {
                 {heroImage && (
                     <Image
                         src={heroImage.imageUrl}
-                        alt="Portrait of Muhammad Suleiman"
+                        alt="SMART HUB"
                         fill
                         className="object-cover rounded-full"
                         data-ai-hint={heroImage.imageHint}

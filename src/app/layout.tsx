@@ -4,8 +4,8 @@ import { cn } from '@/lib/utils';
 import { Toaster } from "@/components/ui/toaster"
 
 export const metadata: Metadata = {
-  title: 'Digital Portfolio Pro',
-  description: 'Crafting Digital Experiences',
+  title: 'SMART HUB',
+  description: 'Your partner in digital excellence.',
 };
 
 export default function RootLayout({

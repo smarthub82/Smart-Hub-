@@ -64,7 +64,7 @@ const Header = () => {
     >
       <div className="container mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <a href="#home" onClick={(e) => handleLinkClick(e, '#home')} className="text-xl font-bold bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
-          M. Suleiman
+          SMART HUB
         </a>
 
         <nav className="hidden md:flex items-center gap-2">

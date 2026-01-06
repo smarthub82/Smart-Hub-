@@ -13,7 +13,7 @@ const Footer = () => {
     <footer className="border-t border-border py-12 px-4 sm:px-6 lg:px-8">
       <div className="mx-auto max-w-7xl text-center">
         <h2 className="mb-6 text-2xl font-bold bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
-          Muhammad Suleiman
+          SMART HUB
         </h2>
         <div className="mb-6 flex justify-center gap-6">
           {socialLinks.map((social) => (
@@ -28,7 +28,7 @@ const Footer = () => {
           ))}
         </div>
         <p className="text-sm text-muted-foreground/60">
-          © {new Date().getFullYear()} Muhammad Suleiman. All rights reserved.
+          © {new Date().getFullYear()} SMART HUB. All rights reserved.
         </p>
       </div>
     </footer>
