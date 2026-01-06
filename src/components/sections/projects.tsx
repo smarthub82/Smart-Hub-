@@ -109,9 +109,9 @@ const Projects = () => {
                  />
               </div>
               <DialogHeader className="p-6 text-left">
-                <DialogTitle className="text-2xl font-bold">Sales Proof</DialogTitle>
+                <DialogTitle className="text-2xl font-bold">Real Results, Real Growth</DialogTitle>
                 <DialogDescription>
-                    Client result screenshot.
+                    Here's a snapshot of the tangible success I help my clients achieve. Numbers don't lie.
                 </DialogDescription>
               </DialogHeader>
             </>
