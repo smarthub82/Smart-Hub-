@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/button";
 import { FadeIn } from "@/components/fade-in";
 import Image from "next/image";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
+import { User } from "lucide-react";
 
 const stats = [
     { value: "5+", label: "Years Experience" },
@@ -38,16 +39,12 @@ const Hero = () => {
                 </FadeIn>
             </div>
              <FadeIn delay={600} className="relative aspect-square max-w-md mx-auto">
-                {heroImage && (
-                    <Image
-                        src={heroImage.imageUrl}
-                        alt="SMART HUB"
-                        fill
-                        className="object-cover rounded-full"
-                        data-ai-hint={heroImage.imageHint}
-                        priority
-                    />
-                )}
+                <div className="w-full h-full rounded-full bg-card border-2 border-dashed border-primary flex items-center justify-center">
+                    <div className="text-center text-muted-foreground">
+                        <User className="w-16 h-16 mx-auto mb-2" />
+                        <p>Your Profile Picture</p>
+                    </div>
+                </div>
             </FadeIn>
         </div>
       
