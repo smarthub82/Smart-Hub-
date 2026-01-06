@@ -5,6 +5,13 @@ import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { Menu } from "lucide-react";
 import { cn } from "@/lib/utils";
+import {
+  Menubar,
+  MenubarContent,
+  MenubarItem,
+  MenubarMenu,
+  MenubarTrigger,
+} from "@/components/ui/menubar";
 
 const navLinks = [
   { href: "#home", label: "Home" },
@@ -26,7 +33,7 @@ const Header = () => {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const handleLinkClick = (e: React.MouseEvent<HTMLAnchorElement, MouseEvent>, href: string) => {
+  const handleLinkClick = (e: React.MouseEvent<HTMLAnchorElement, MouseEvent> | React.MouseEvent<HTMLDivElement, MouseEvent>, href: string) => {
     e.preventDefault();
     document.querySelector(href)?.scrollIntoView({ behavior: 'smooth' });
     setIsMobileMenuOpen(false);
@@ -56,10 +63,22 @@ const Header = () => {
           Portfolio
         </a>
 
-        <nav className="hidden md:flex items-center gap-8">
-          {navLinks.map((link) => (
-            <NavLink key={link.href} {...link} />
-          ))}
+        <nav className="hidden md:flex items-center gap-2">
+          <Menubar className="border-none bg-transparent">
+            {navLinks.map((link) => (
+               <MenubarMenu key={link.href}>
+                 <MenubarTrigger asChild>
+                    <a
+                      href={link.href}
+                      onClick={(e) => handleLinkClick(e, link.href)}
+                      className="text-muted-foreground transition-colors hover:text-accent-foreground relative py-2 text-sm after:absolute after:bottom-0 after:left-0 after:h-0.5 after:bg-gradient-to-r from-primary to-accent after:w-0 after:transition-all after:duration-300 hover:after:w-full cursor-pointer"
+                    >
+                      {link.label}
+                    </a>
+                 </MenubarTrigger>
+               </MenubarMenu>
+            ))}
+          </Menubar>
         </nav>
 
         <div className="flex items-center gap-2">
